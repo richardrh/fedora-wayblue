@@ -8,7 +8,6 @@ modules:
 
       copr:
         - scottames/ghostty
-        - jdxcode/mise
 
       files:
         - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
@@ -110,11 +109,6 @@ modules:
         - ethtool
         - smartmontools
         - nvme-cli
-
-        # --------------------------------------------------
-        # Project and user tool versions
-        # --------------------------------------------------
-        - mise
 
         # --------------------------------------------------
         # Containers
